@@ -155,24 +155,22 @@
 * D. ScrumMaster
 ----
 ####   Scrum的框架角色包括?
-
 *  A. ScrumMaster,ProductOwner,产品经理
 *  B. 项目经理,ProductOwner, 开发团队
 *  C. ScrumMaster,ProductOwner, 开发团队
 * D. ScrumMaster ,项目经理，开发团队
 ----
 #### 一个Scrum团队开发团队推荐的大小？
- *  A. 最少7
-       * B. 3个人到9个人
-           *  C. 7加减2
-        *  D. 9
+* A. 最少7
+* B. 3个人到9个人
+* C. 7加减2
+* D. 9
 ----
 #### 3）团队在Sprint中是如何被指导的？（ C ）
-
-   * A. ScrumMaster指导，以确定他们没有浪费时间
-           * B. ProductOwner参加每日站会，进行指导
-          * C. 由他们的集体知识和经验来指导
-           * D. 由项目文档和Scrum流程进行指导
+* A. ScrumMaster指导，以确定他们没有浪费时间
+* B. ProductOwner参加每日站会，进行指导
+* C. 由他们的集体知识和经验来指导
+* D. 由项目文档和Scrum流程进行指导
 ----
 #### Sprint中ProductOwner做什么？（ B ）
 
